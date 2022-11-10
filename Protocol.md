@@ -1,0 +1,50 @@
+# Custom data types
+
+### <u>Var Int</u>
+
+Variable int is a way to store and send int value with a minimum of bytes
+
+For each byte, the MSB indicate if there is a next byte, the other seven are the value
+
+Ex :
+> To store 114 :<br>
+> 01110010<br>
+> 0 : has no other byte to read<br>
+> 1110010 : The value : 112<br>
+
+> To store 634 :<br>
+> 10000100 01111010<br>
+> 1 : has other byte to read<br>
+> 0000100 : The value : 4<br>
+> 0 : has no other byte to read<br>
+> 1111010 : The value : 122<br>
+> To get final result we just need to do this : `(4<<7) | 122`
+
+### <u>Var Long</u>
+
+Same as Var int but to store a long
+
+### <u>Bytes (or String)</u>
+
+This custom data type allow us to implement a little checksum and facilitates communication via network
+
+Data structure
+
+| Size    | Data          | Checksum      |
+| ------- | ------------- | ------------- |
+| Var int | Bytes (char*) | 1 byte (char) |
+
+/!\ `Size` is the size of data only<br>
+/?\ `Checksum` corresponds to all `Data` bytes XORed together
+
+
+### /!\ All other data types are in little-endian
+
+
+# Packet Structure
+
+| Size    | Packet ID     | Packet Data   |
+| ------- | ------------- | ------------- |
+| Var int | 1 byte (char) | Bytes (char*) |
+
+/!\  Here, Size corresponds to the `Packet Data` length + `Packet ID` length (which is one byte no matter what packet it is)
