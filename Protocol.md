@@ -39,7 +39,7 @@ Data structure
 
 ### <u>Other data types</u>
 
-All other data types are in little-endian
+All other data types are in big-endian
 
 
 # Packet Structure
