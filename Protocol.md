@@ -37,8 +37,9 @@ Data structure
 /!\ `Size` is the size of data only<br>
 /?\ `Checksum` corresponds to all `Data` bytes XORed together
 
+### <u>Other data types</u>
 
-### /!\ All other data types are in little-endian
+All other data types are in little-endian
 
 
 # Packet Structure
