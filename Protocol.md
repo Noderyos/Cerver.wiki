@@ -49,3 +49,23 @@ All other data types are in big-endian
 | Var int | 1 byte (char) | Bytes (char*) |
 
 /!\  Here, Size corresponds to the `Packet Data` length + `Packet ID` length (which is one byte no matter what packet it is)
+
+# Normal connect sequence
+
+1. Client connects to server
+2. **C** &rarr; **S**: Status Request
+3. **S** &rarr; **C**: Status Response
+
+# Protocol packets description
+
+## Status Request
+
+| Packet ID | Bound To | Field Name | Field Type    | Notes      |
+| --------- | -------- | ---------- | ------------- | ---------- |
+| 0x00      | Client   | no fields  |               |            |
+
+## Status Response
+
+| Packet ID | Bound To | Field Name | Field Type    | Notes          |
+| --------- | -------- | ---------- | ------------- | -------------- |
+| 0x00      | Server   | Banner     | String        | A funny banner |
