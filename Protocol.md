@@ -50,7 +50,9 @@ All other data types are in big-endian
 
 /!\  Here, Size corresponds to the `Packet Data` length + `Packet ID` length (which is one byte no matter what packet it is)
 
-# Normal connect sequence
+# Packets sequences
+
+## Normal connect sequence
 
 1. Client connects to server
 2. **C** &rarr; **S**: Status Request
