@@ -67,3 +67,15 @@ empty right now
 | Packet ID | Bound To | Field Name | Field Type    | Notes                                  |
 | --------- | -------- | ---------- | ------------- | -------------------------------------- |
 | 0x00      | Server   | Files      | String        | List of files separated by a null byte |
+
+## Get file Request
+
+| Packet ID | Bound To | Field Name | Field Type    | Notes                            |
+| --------- | -------- | ---------- | ------------- | -------------------------------- |
+| 0x01      | Client   | File Name  | String        | Full path of the file to get     |
+
+## Get file Response
+
+| Packet ID | Bound To | Field Name | Field Type    | Notes               |
+| --------- | -------- | ---------- | ------------- | ------------------- |
+| 0x01      | Server   | Content    | Data          | Content of the file |
