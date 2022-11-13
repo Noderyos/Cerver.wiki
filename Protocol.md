@@ -52,7 +52,15 @@ All other data types are in big-endian
 
 # Packets sequences
 
-empty right now
+## List files
+
+1. **C** &rarr; **S**: List files Request
+1. **S** &rarr; **C**: List files Response
+
+## Get a file
+
+1. **C** &rarr; **S**: Get file Request
+1. **S** &rarr; **C**: Get file Response
 
 # Protocol packets description
 
