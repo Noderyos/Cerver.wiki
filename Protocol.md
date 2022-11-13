@@ -58,9 +58,9 @@ empty right now
 
 ## List files Request
 
-| Packet ID | Bound To | Field Name | Field Type    | Notes                            |
-| --------- | -------- | ---------- | ------------- | -------------------------------- |
-| 0x00      | Client   | Path       | String        | Path were you want to list files |
+| Packet ID | Bound To | Field Name | Field Type    | Notes                             |
+| --------- | -------- | ---------- | ------------- | --------------------------------- |
+| 0x00      | Client   | Path       | String        | Path where you want to list files |
 
 ## List files Response
 
