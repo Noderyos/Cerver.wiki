@@ -52,22 +52,18 @@ All other data types are in big-endian
 
 # Packets sequences
 
-## Normal connect sequence
-
-1. Client connects to server
-2. **C** &rarr; **S**: Status Request
-3. **S** &rarr; **C**: Status Response
+empty right now
 
 # Protocol packets description
 
-## Status Request
+## List files Request
 
-| Packet ID | Bound To | Field Name | Field Type    | Notes      |
-| --------- | -------- | ---------- | ------------- | ---------- |
-| 0x00      | Client   | no fields  |               |            |
+| Packet ID | Bound To | Field Name | Field Type    | Notes                            |
+| --------- | -------- | ---------- | ------------- | -------------------------------- |
+| 0x00      | Client   | Path       | String        | Path were you want to list files |
 
-## Status Response
+## List files Response
 
-| Packet ID | Bound To | Field Name | Field Type    | Notes          |
-| --------- | -------- | ---------- | ------------- | -------------- |
-| 0x00      | Server   | Banner     | String        | A funny banner |
+| Packet ID | Bound To | Field Name | Field Type    | Notes                                  |
+| --------- | -------- | ---------- | ------------- | -------------------------------------- |
+| 0x00      | Server   | Files      | String        | List of files separated by a null byte |
